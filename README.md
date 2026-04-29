@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # University Exam Form Portal
 
 A simple Django application for managing university exam form submissions.
@@ -162,3 +163,6 @@ examportal/
 - Form history/previous submissions
 - PDF export of submitted forms
 - Email verification for registration
+=======
+# Django-Assignment_05
+>>>>>>> 6318d98029e4658f2346cfe90f5b4a32a9082e11
